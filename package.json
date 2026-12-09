@@ -1,0 +1,52 @@
+{
+  "name": "@argszero/dsh-preset-roster-filter",
+  "version": "0.1.0",
+  "description": "Hide delegation-only agent presets from the human-facing preset roster while keeping every one of them resolvable by id. Answers discussion #15234 gap 2.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4 <0.3.0"
+  },
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/index.d.ts",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argszero/dsh-preset-roster-filter.git"
+  },
+  "homepage": "https://github.com/argszero/dsh-preset-roster-filter#readme",
+  "bugs": {
+    "url": "https://github.com/argszero/dsh-preset-roster-filter/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "agent-preset",
+    "preset-roster",
+    "delegation",
+    "subagent"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.spec.mjs\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

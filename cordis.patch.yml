@@ -1,0 +1,4 @@
+# One row: the filter wraps the preset registry's wire roster method.
+- insert:
+    - id: preset-roster-filter
+      name: '@argszero/dsh-preset-roster-filter'
